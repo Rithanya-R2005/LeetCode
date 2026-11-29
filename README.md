@@ -39,6 +39,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Rithanya-R2005/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0695-max-area-of-island](https://github.com/Rithanya-R2005/LeetCode/tree/master/0695-max-area-of-island) |
 | [0867-transpose-matrix](https://github.com/Rithanya-R2005/LeetCode/tree/master/0867-transpose-matrix) |
+| [0877-stone-game](https://github.com/Rithanya-R2005/LeetCode/tree/master/0877-stone-game) |
 | [0944-delete-columns-to-make-sorted](https://github.com/Rithanya-R2005/LeetCode/tree/master/0944-delete-columns-to-make-sorted) |
 | [0958-sort-array-by-parity-ii](https://github.com/Rithanya-R2005/LeetCode/tree/master/0958-sort-array-by-parity-ii) |
 | [0994-rotting-oranges](https://github.com/Rithanya-R2005/LeetCode/tree/master/0994-rotting-oranges) |
@@ -188,6 +189,7 @@
 | [0509-fibonacci-number](https://github.com/Rithanya-R2005/LeetCode/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Rithanya-R2005/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0788-rotated-digits](https://github.com/Rithanya-R2005/LeetCode/tree/master/0788-rotated-digits) |
+| [0877-stone-game](https://github.com/Rithanya-R2005/LeetCode/tree/master/0877-stone-game) |
 | [1130-last-stone-weight-ii](https://github.com/Rithanya-R2005/LeetCode/tree/master/1130-last-stone-weight-ii) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Rithanya-R2005/LeetCode/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/Rithanya-R2005/LeetCode/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
@@ -304,6 +306,7 @@
 | [0441-arranging-coins](https://github.com/Rithanya-R2005/LeetCode/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Rithanya-R2005/LeetCode/tree/master/0509-fibonacci-number) |
 | [0788-rotated-digits](https://github.com/Rithanya-R2005/LeetCode/tree/master/0788-rotated-digits) |
+| [0877-stone-game](https://github.com/Rithanya-R2005/LeetCode/tree/master/0877-stone-game) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Rithanya-R2005/LeetCode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [1925-count-square-sum-triples](https://github.com/Rithanya-R2005/LeetCode/tree/master/1925-count-square-sum-triples) |
 | [2739-total-distance-traveled](https://github.com/Rithanya-R2005/LeetCode/tree/master/2739-total-distance-traveled) |
@@ -440,4 +443,16 @@
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rithanya-R2005/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Minimax
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Rithanya-R2005/LeetCode/tree/master/0877-stone-game) |
+## Game Theory
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Rithanya-R2005/LeetCode/tree/master/0877-stone-game) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0877-stone-game](https://github.com/Rithanya-R2005/LeetCode/tree/master/0877-stone-game) |
 <!---LeetCode Topics End-->
