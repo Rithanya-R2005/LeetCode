@@ -165,6 +165,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Rithanya-R2005/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Rithanya-R2005/LeetCode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Rithanya-R2005/LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0069-sqrtx](https://github.com/Rithanya-R2005/LeetCode/tree/master/0069-sqrtx) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Rithanya-R2005/LeetCode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/Rithanya-R2005/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0300-longest-increasing-subsequence](https://github.com/Rithanya-R2005/LeetCode/tree/master/0300-longest-increasing-subsequence) |
@@ -301,6 +302,7 @@
 | [0048-rotate-image](https://github.com/Rithanya-R2005/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/Rithanya-R2005/LeetCode/tree/master/0050-powx-n) |
 | [0062-unique-paths](https://github.com/Rithanya-R2005/LeetCode/tree/master/0062-unique-paths) |
+| [0069-sqrtx](https://github.com/Rithanya-R2005/LeetCode/tree/master/0069-sqrtx) |
 | [0263-ugly-number](https://github.com/Rithanya-R2005/LeetCode/tree/master/0263-ugly-number) |
 | [0396-rotate-function](https://github.com/Rithanya-R2005/LeetCode/tree/master/0396-rotate-function) |
 | [0441-arranging-coins](https://github.com/Rithanya-R2005/LeetCode/tree/master/0441-arranging-coins) |
@@ -455,4 +457,8 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Rithanya-R2005/LeetCode/tree/master/0877-stone-game) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Rithanya-R2005/LeetCode/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
