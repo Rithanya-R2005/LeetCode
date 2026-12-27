@@ -145,6 +145,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Rithanya-R2005/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3606-coupon-code-validator](https://github.com/Rithanya-R2005/LeetCode/tree/master/3606-coupon-code-validator) |
 | [3612-process-string-with-special-operations-i](https://github.com/Rithanya-R2005/LeetCode/tree/master/3612-process-string-with-special-operations-i) |
+| [3894-traffic-signal-color](https://github.com/Rithanya-R2005/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -296,6 +297,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Rithanya-R2005/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3612-process-string-with-special-operations-i](https://github.com/Rithanya-R2005/LeetCode/tree/master/3612-process-string-with-special-operations-i) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Rithanya-R2005/LeetCode/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3894-traffic-signal-color](https://github.com/Rithanya-R2005/LeetCode/tree/master/3894-traffic-signal-color) |
 | [4058-compute-alternating-sum](https://github.com/Rithanya-R2005/LeetCode/tree/master/4058-compute-alternating-sum) |
 ## Math
 |  |
@@ -322,6 +324,7 @@
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Rithanya-R2005/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Rithanya-R2005/LeetCode/tree/master/3726-remove-zeros-in-decimal-representation) |
 | [3870-count-commas-in-range](https://github.com/Rithanya-R2005/LeetCode/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/Rithanya-R2005/LeetCode/tree/master/3894-traffic-signal-color) |
 ## Tree
 |  |
 | ------- |
