@@ -150,6 +150,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Rithanya-R2005/LeetCode/tree/master/0020-valid-parentheses) |
+| [0901-online-stock-span](https://github.com/Rithanya-R2005/LeetCode/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Rithanya-R2005/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Rithanya-R2005/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Rithanya-R2005/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -341,6 +342,7 @@
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Rithanya-R2005/LeetCode/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0303-range-sum-query-immutable](https://github.com/Rithanya-R2005/LeetCode/tree/master/0303-range-sum-query-immutable) |
+| [0901-online-stock-span](https://github.com/Rithanya-R2005/LeetCode/tree/master/0901-online-stock-span) |
 ## Binary Tree
 |  |
 | ------- |
@@ -473,4 +475,12 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Rithanya-R2005/LeetCode/tree/master/0069-sqrtx) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Rithanya-R2005/LeetCode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Rithanya-R2005/LeetCode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
